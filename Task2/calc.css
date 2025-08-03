@@ -1,0 +1,37 @@
+.calc{
+    padding: 20px;
+    border-radius: 20px;
+}
+#display{
+    width: 100%;
+    padding: 0px;
+    font-size:25px;
+    text-align: right;
+    background : rgb(255, 255, 255);
+    color:rgb(4, 0, 0);
+    border:none;
+}
+.buttons {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: repeat(4, 60px);
+  gap: 10px;
+}
+.btn{
+    padding: 20px;
+    font-size :20px;
+    background-color:  rgba(4, 0, 0, 0.927);
+    color:antiquewhite;
+    border-radius: 20px;
+    cursor:pointer;
+}
+.btn:hover{
+    background-color: rgb(99, 75, 75);
+}
+.operator{
+    background-color: grey;
+}
+.equal{
+    grid-column: span 4;
+    background-color: rgb(236, 7, 7);
+}
